@@ -1,0 +1,11 @@
+; stealthguard.inf - UEFI driver metadata (placeholder)
+; This file is for documentation and build examples only. Do not treat as a real driver manifest.
+
+[Defines]
+  INF_VERSION                   = 0x00010000
+
+[Sources]
+  ; source files: main.c (placeholder)
+
+[Packages]
+  MdePkg/MdePkg.dec
